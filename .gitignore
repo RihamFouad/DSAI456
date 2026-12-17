@@ -1,0 +1,19 @@
+# Raw corpus: never commit (2.7 GB; CC BY-SA 4.0, obtain from the official source)
+ArzEn_SpeechCorpus_1.0/
+ArzEn_SpeechCorpus_1.0.zip
+__MACOSX/
+*.WAV
+*.wav
+
+# Generated data (rebuild with scripts/prepare_data.py)
+data/
+
+# macOS junk
+._*
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
