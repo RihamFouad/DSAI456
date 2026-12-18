@@ -21,12 +21,11 @@ import csv
 import hashlib
 import io
 import json
-import math
 import os
 import random
 import shutil
 import sys
-from collections import Counter, defaultdict
+from collections import defaultdict
 from fractions import Fraction
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))

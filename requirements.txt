@@ -1,7 +1,15 @@
-# Python 3.10 (tested on 3.10, Windows 10). Exact transitive versions: requirements-lock.txt
+# Python 3.11 (tested on Windows). Exact versions: requirements-lock.txt
 datasets==3.6.0      # <4: v4 decodes audio with torchcodec; 3.x uses soundfile
 soundfile==0.13.1
 librosa==0.11.0      # required by datasets 3.x to decode the Audio column
 numpy==2.2.6
 scipy==1.15.3        # resampling fallback (corpus audio is already 16 kHz)
 pytest==8.3.5
+
+# Whisper baseline and LoRA training (install the CUDA PyTorch wheel first for GPU use)
+torch==2.7.1
+transformers==4.52.4
+peft==0.15.2
+accelerate==1.7.0
+matplotlib==3.10.3
+gradio==5.34.2

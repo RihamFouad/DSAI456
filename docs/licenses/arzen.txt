@@ -1,0 +1,20 @@
+License - please read the following license:
+//////////////////////////////////////////////////////////////////////
+// License for ArzEn Speech Corpus
+//////////////////////////////////////////////////////////////////////
+
+The ArzEn Speech Corpus files are provided under an Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) License.
+(Link: https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1)
+
+If you use this corpus, please cite the ArzEn Speech Corpus paper:
+
+Hamed, Injy, Ngoc Thang Vu, and Slim Abdennadher. "ArzEn: A speech corpus for code-switched Egyptian Arabic-English." In Proceedings of the 12th Language Resources and Evaluation Conference (2020).
+
+@inproceedings{Hamed:2020:arzenspeechcorpus,
+    title = "{ArzEn}: A speech corpus for code-switched {E}gyptian {A}rabic-{E}nglish",
+    author = "Injy Hamed and Ngoc Thang Vu and Slim Abdennadher",
+    booktitle = "Proceedings of the 12th Language Resources and Evaluation Conference (LREC)",
+    year = "2020"
+}
+
+//////////////////////////////////////////////////////////////////////

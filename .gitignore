@@ -8,6 +8,9 @@ __MACOSX/
 # Generated data (rebuild with scripts/prepare_data.py)
 data/
 
+# Local coursework records, archived experiments and submission documents
+/reports/
+
 # macOS junk
 ._*
 .DS_Store
